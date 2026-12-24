@@ -5,7 +5,7 @@ Email Me 👉 ✉️ **soundaryadeep24@gmail.com** For Collaboration/Project or 
 
 - 🔭 **I’m currently working on:**student management portal
 - 🌱 **I’m currently learning:** javascript
-- 👯 **I’m looking to collaborate on:** cybersecurity projects
+- 👯 **I’m looking to collaborate on:** cybersecurity project
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** soundaryadeep24@gmail.com
 - 😄 **Pronouns:** Soundarya
